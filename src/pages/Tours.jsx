@@ -54,7 +54,7 @@ function Tours() {
             Find Your Perfect Adventure
           </h1>
 
-          <p className="text-gray-600 max-w-2xl mx-auto mt-4">
+          <p className="text-black max-w-2xl mx-auto mt-4">
             Choose from our carefully selected tour packages and
             discover unforgettable experiences around the world.
           </p>

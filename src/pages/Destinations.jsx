@@ -55,7 +55,7 @@ function Destinations() {
             Popular Destinations
           </h1>
 
-          <p className="text-gray-600 max-w-2xl mx-auto mt-4">
+          <p className="text-black text-md max-w-2xl mx-auto mt-4">
             Explore some of the world's most beautiful destinations
             and discover your next unforgettable adventure.
           </p>
